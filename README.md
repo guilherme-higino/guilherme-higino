@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **guilherme-higino/guilherme-higino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
